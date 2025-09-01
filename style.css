@@ -1,0 +1,163 @@
+/* Pengaturan Dasar dan Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #121212; /* Warna latar belakang gelap */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+/* Header dan Navigasi */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    font-weight: 600;
+    padding-bottom: 5px;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+    color: #FFD700; /* Warna aksen kuning */
+    border-bottom: 2px solid #FFD700;
+}
+
+.btn-hire {
+    background-color: #FFD700;
+    color: #121212;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-hire:hover {
+    background-color: #e6c300;
+}
+
+/* Bagian Utama (Hero Section) */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+    min-height: 80vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #FFD700; /* Warna aksen untuk nama */
+}
+
+.hero-text h2 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    color: #cccccc;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+/* Ikon Sosial Media */
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    margin-right: 15px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #FFD700;
+    border-color: #FFD700;
+    color: #121212;
+}
+
+/* Tombol Download CV */
+.btn-download {
+    display: inline-block;
+    margin-top: 30px;
+    background-color: #FFD700;
+    color: #121212;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-download:hover {
+    background-color: #e6c300;
+}
+
+/* Gambar di Sebelah Kanan */
+.hero-image {
+    flex-basis: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    display: flex;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    /* Efek untuk membuat gambar terlihat lebih menyatu */
+    filter: grayscale(30%) contrast(110%);
+}
+
